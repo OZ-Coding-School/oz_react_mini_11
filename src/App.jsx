@@ -8,7 +8,7 @@ import { MovieDetail } from "./components/MovieDetail";
 import { MovieSearch } from "./components/MovieSearch";
 import MyFavorite from "./components/MyFavorite";
 import { MyPage } from "./components/MyPage";
-import { MyPageHome } from "./components/myPageHome";
+import { MyPageHome } from "./components/MyPageHome";
 import { MyProfile } from "./components/MyProfile";
 import { MyReview } from "./components/MyReview";
 import OAuthCallback from "./components/OAuthCallback";
@@ -37,7 +37,7 @@ function App() {
     `${API_URL}/movie/popular?language=ko&page=1`
   );
   const { data: topData } = useFetch(
-    `${API_URL}/movie/top_rated?language=en-US&page=1`
+    `${API_URL}/trending/movie/day?language=en-US&page=1`
   );
   const { data: playingList } = useFetch(
     `${API_URL}/movie/now_playing?language=ko&page=1`
